@@ -1,1 +1,1 @@
-# tata-aig
+# tata-aig-demo
